@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS estudos_sql;
+USE estudos_sql;
+CREATE TABLE IF NOT EXISTS clientes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    cidade VARCHAR(80),
+    criado_em DATE NOT NULL
+);
